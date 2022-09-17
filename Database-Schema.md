@@ -1,0 +1,1 @@
+![](https://github.com/jameswonlee/airbnb-api-project/blob/main/airbnb_dbdiagram.png?raw=true)
