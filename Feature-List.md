@@ -4,15 +4,16 @@
 * Users can log out of their account and be redirected to the homepage.
 
 # Spots
-* A user can view all spots.
-* A user can create a spot.
-* All spots owned by the user can be viewed and edited.
-* A user can view details of a spot.
-* A spot can be deleted by the owner.
+* User can view all spots.
+* User can create a spot.
+* User can view details of a spot.
+* User can view/edit all spots they they own.
+* Spot can be deleted by the owner.
 
 # Reviews
 * Reviews can be viewed for all spots.
-* A review can be created/edited for a spot.
-* A review can be deleted.
+* Reviews created by user can be viewed/edited.
+* Review can be created/edited for a spot.
+* Review can be deleted.
 
 
