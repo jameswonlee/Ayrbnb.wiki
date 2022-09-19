@@ -1,4 +1,3 @@
-
 store = {
   session: {},
   spots: {
@@ -59,4 +58,3 @@ store = {
     },
   },
 };
-
