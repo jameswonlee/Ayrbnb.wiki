@@ -7,7 +7,7 @@
 
 [Database Schema](https://github.com/jameswonlee/airbnb-api-project/wiki/Database-Schema)
 
-[Feature List](https://github.com/jameswonlee/airbnb-api-project/wiki/Feature-List)
+[https://github.com/jameswonlee/airbnb-clone/wiki/Features-List](Features List)
 
 [Redux Store State](https://github.com/jameswonlee/airbnb-api-project/wiki/Redux-Store-Shape)
 
