@@ -1,1 +1,1 @@
-![](https://github.com/jameswonlee/airbnb-api-project/blob/main/airbnb_dbdiagram.png?raw=true)
+![Database Schema](https://github.com/jameswonlee/airbnb-clone/blob/main/backend/assets/airbnb_dbdiagram.png?raw=true)![](https://github.com/jameswonlee/airbnb-api-project/blob/main/airbnb_dbdiagram.png?raw=true)
