@@ -3,7 +3,8 @@
 * Users can log into their account with their username and password.
 * Users can log out of their account and be redirected to the homepage.
 
-# Spots
+
+🏠# Spots
 * User can view all spots.
 * User can create a spot.
 * User can view details of a spot.
