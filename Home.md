@@ -1,4 +1,4 @@
-# Welcome to the airbnb-api-project wiki!
+# Welcome to the Ayrbnb wiki!
 
 
 # API Routes
