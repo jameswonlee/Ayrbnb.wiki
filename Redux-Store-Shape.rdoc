@@ -1,55 +1,58 @@
 ```js
 store = {
   session: {},
-  allSpots: {
-    [spotId]: {
+  spots: {
+    allSpots: {
+      [spotId]: {
+        spotData,
+      },
+    },
+    singleSpot: {
       spotData,
-    },
-    optionalOrderedList: [],
-  },
-  singleSpot: {
-    spotData,
-    SpotImages: [imagesData],
-    Owner: {
-      ownerData,
-    },
-  },
-  spotReviews: {
-    [reviewId]: {
-      reviewData,
-      User: {
-        userData,
-      },
-      ReviewImages: [imagesData],
-    },
-    optionalOrderedList: [],
-  },
-  userReviews: {
-    [reviewId]: {
-      reviewData,
-      User: {
-        userData,
-      },
-      Spot: {
-        spotData,
-      },
-      ReviewImages: [imagesData],
-    },
-  },
-  spotBookings: {
-    [bookingId]: {
-      bookingData,
-    },
-    optionalOrderedList: [],
-  },
-  userBookings: {
-    [bookingId]: {
-      bookingData,
-      Spot: {
-        spotData,
+      SpotImages: [imagesData],
+      Owner: {
+        ownerData,
       },
     },
-    optionalOrderedList: [],
+  },
+  reviews: {
+    spot: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        ReviewImages: [imagesData],
+      },
+      optionalOrderedList: [],
+    },
+    user: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        Spot: {
+          spotData,
+        },
+        ReviewImages: [imagesData],
+      },
+    },
+  },
+  bookings: {
+    user: {
+      [bookingId]: {
+        bookingData,
+        Spot: {
+          spotData,
+        },
+      },
+    },
+    spot: {
+      [bookingId]: {
+        bookingData,
+      },
+    },
   },
 };
 ```
