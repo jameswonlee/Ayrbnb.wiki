@@ -7,6 +7,6 @@
 
 [Features List](https://github.com/jameswonlee/airbnb-clone/wiki/Features-List)
 
-[Redux Store State](https://github.com/jameswonlee/airbnb-api-project/wiki/Redux-Store-Shape)
+[Redux Store Shape](https://github.com/jameswonlee/airbnb-api-project/wiki/Redux-Store-Shape)
 
 
