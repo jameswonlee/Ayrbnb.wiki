@@ -16,4 +16,13 @@
 * Review can be created/edited for a spot.
 * Review can be deleted.
 
+# Bookings
+* User can create a booking for a spot.
+* User can view all of their bookings.
+* User can update a booking.
+* User can delete a booking.
+
+# GoogleMaps API
+* User can view the location of a spot.
+
 
